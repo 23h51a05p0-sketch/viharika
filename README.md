@@ -1,0 +1,1 @@
+print("viharik first program")
